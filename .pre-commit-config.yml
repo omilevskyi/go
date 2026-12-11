@@ -32,16 +32,17 @@ repos:
       - id: go-build
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       - id: check-github-actions
       - id: check-github-workflows
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.1
     hooks:
       - id: zizmor
         args: ["--config=.zizmor.yml", "--no-progress"]
+        files: ^\.github/workflows/.*\.ya?ml$
 
   - repo: https://github.com/homebysix/pre-commit-macadmin
     rev: v1.25.1
