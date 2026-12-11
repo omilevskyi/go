@@ -74,16 +74,16 @@ jobs:
         id: cmd
         run: |
           set -o pipefail
-          for cmdir in $(
+          APPS=$(for cmdir in $(
                 go work edit -json | jq --raw-output '.Use[].DiskPath | select(. != ".")' |
                 awk --field-separator=/ '{ print NF-1 "\t" $0 }' |
                 sort --reverse --numeric-sort | cut --fields=2
               ); do
             for dir in ${DIRS}; do
               dir="${dir}/"
-              test "${dir#${cmdir}/}" = "${dir}" || APPS="${APPS}${APPS:+ }${cmdir##*/}"
+              test "${dir#${cmdir}/}" = "${dir}" || echo "${cmdir##*/}"
             done
-          done
+          done | sort --unique | xargs)
           echo "apps=${APPS}" | tee --append "${GITHUB_OUTPUT}"
         env:
           DIRS: ${{ steps.go.outputs.dirs }}
