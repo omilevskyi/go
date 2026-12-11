@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.0
 	github.com/aws/aws-sdk-go-v2/config v1.33.21
-	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.65.1
+	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.65.3
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/go-openapi/testify/v2 v2.8.1
 	github.com/mattn/go-isatty v0.0.24
@@ -16,8 +16,8 @@ require (
 require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.3 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.9 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.13 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.13 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.15 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.15 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.12 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.25 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.12 // indirect
