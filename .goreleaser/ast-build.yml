@@ -1,0 +1,18 @@
+  - id: ast
+    main: ./cmd/ast
+    binary: ast
+    env:
+      - CGO_ENABLED=0
+    mod_timestamp: "{{ .CommitTimestamp }}"
+    tags:
+      - static_build
+    flags:
+      - -trimpath
+      - -buildvcs=false
+    ldflags:
+      - -s -w
+      - -X main.version={{ .Version }}
+    goos:
+      - freebsd
+    goarch:
+      - amd64

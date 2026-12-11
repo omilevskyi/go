@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/mattn/go-isatty v0.0.24
-	github.com/omilevskyi/go v0.1.46
+	github.com/omilevskyi/go v0.1.47
 	golang.org/x/sys v0.51.0
 )
 
