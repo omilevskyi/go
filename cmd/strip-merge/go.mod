@@ -3,7 +3,7 @@ module github.com/omilevskyi/go/strip-merge
 go 1.27
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/omilevskyi/go v0.1.47
 )
 
