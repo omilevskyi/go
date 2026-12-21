@@ -2,4 +2,4 @@ module github.com/omilevskyi/go/ast
 
 go 1.27
 
-require github.com/urfave/cli/v3 v3.14.0
+require github.com/urfave/cli/v3 v3.15.2
